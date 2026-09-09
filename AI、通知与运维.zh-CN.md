@@ -1,4 +1,6 @@
-# AI、通知与运维
+# AI、通知与运维（中文）
+
+[English](AI-Notifications-and-Operations) | 中文
 
 ## 配置 AI 服务
 
